@@ -1,6 +1,6 @@
 // eslint-disable-next-line no-unused-vars
 import { motion } from 'framer-motion';
-import { Mail, Building2, Phone, Clock, ExternalLink } from 'lucide-react';
+import { Mail, Phone, Clock, ExternalLink } from 'lucide-react';
 import './Pages.css';
 
 export default function Contact() {
@@ -19,15 +19,7 @@ export default function Contact() {
             <div style={{ background: 'linear-gradient(160deg, #eaf4f4 0%, white 100%)', border: '1px solid rgba(0, 109, 109, 0.15)', borderRadius: '16px', padding: 'clamp(1.5rem, 5vw, 3.5rem)', height: '100%', borderTop: '4px solid #006D6D', boxShadow: '0 4px 24px rgba(0, 109, 109, 0.07)' }}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
 
-                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '1.2rem' }}>
-                  <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(0, 109, 109, 0.08)', border: '1px solid rgba(0, 109, 109, 0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#006D6D', flexShrink: 0 }}>
-                    <Building2 size={22} />
-                  </div>
-                  <div>
-                    <p style={{ color: '#011f1f', fontWeight: 600, fontSize: '1rem', lineHeight: 1.6 }}>RRP Investments Private Limited</p>
-                    <p style={{ color: '#2d5c5c', lineHeight: 1.7, marginTop: '0.25rem', fontSize: '0.95rem' }}>7th Floor, B Wing, Khandelwal House,<br/>Poddar Rd, Near Poddar Park,<br/>Malad (E), Mumbai-400097</p>
-                  </div>
-                </div>
+
 
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '1.2rem' }}>
                   <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(0, 109, 109, 0.08)', border: '1px solid rgba(0, 109, 109, 0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#006D6D', flexShrink: 0 }}>
